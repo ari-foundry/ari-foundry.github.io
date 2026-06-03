@@ -12,8 +12,15 @@ including `docs/dev`.
 here. `ari-lint`, `ari-lsp`, and editor docs are currently bundled in
 `ari` until those projects split.
 
-The full portal skeleton will be added in the next step. GitHub Pages
-deployment is intended to use GitHub Actions as the Pages source.
+## Portal Pages
+
+- [Home](index.md)
+- [Projects](projects.md)
+- [Install](install.md)
+- [Releases](releases.md)
+- [Compatibility](compatibility.md)
+
+GitHub Pages deployment is intended to use GitHub Actions as the Pages source.
 
 Custom domain work is future work and must not be added unless explicitly
 requested.
